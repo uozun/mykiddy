@@ -370,7 +370,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             choiceItems.append(item)
         }
         add("kiddy", "kiddy")
-        add("friend", "friend")
+        add("friends", "friend")
         menu.addItem(.separator())
         let quit = NSMenuItem(title: "Quit",action: #selector(quit), keyEquivalent: "q")
         quit.target = self

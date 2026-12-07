@@ -4,7 +4,7 @@
 
 A free Mac app: a kitten walks around on your screen, chases your mouse cursor, and taps it with its paw.
 
-Two ways to play: **kiddy** (one striped kitten) and **friend** (the kitten and a Munchkin together).
+Two ways to play: **kiddy** (one striped kitten) and **friends** (the kitten and a Munchkin together).
 
 ---
 
@@ -56,7 +56,7 @@ To remove the app, quit it and drag MyKiddy to the Trash.
 | Item | What it does |
 |---|---|
 | kiddy | One striped kitten. |
-| friend | The kitten (big brother) and the Munchkin (little brother). |
+| friends | The kitten (big brother) and the Munchkin (little brother). |
 | Quit | The cats go home. |
 
 ## Safety
