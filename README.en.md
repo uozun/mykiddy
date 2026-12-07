@@ -17,7 +17,11 @@ Two ways to play: **kiddy** (one striped kitten) and **friends** (the kitten and
 **MyKiddy** appears in your Downloads folder.
 (If you only see `MyKiddy.zip`, double-click it.)
 
-### 2. Double-click MyKiddy
+### 2. Move it to Applications
+
+Open **Finder** → **Downloads**, then drag **MyKiddy** onto **Applications** in the sidebar. Open **Applications**.
+
+### 3. Double-click MyKiddy
 
 **The first time, you’ll see a message like this. Nothing is broken.**
 
@@ -25,7 +29,7 @@ Two ways to play: **kiddy** (one striped kitten) and **friends** (the kitten and
 
 Click **Done**. Do **not** click the blue “Move to Trash”.
 
-### 3. Tell your Mac it’s OK
+### 4. Tell your Mac it’s OK
 
 1. **Apple menu** (top left) → **System Settings**
 2. **Privacy & Security** in the sidebar
@@ -38,7 +42,7 @@ Click **Done**. Do **not** click the blue “Move to Trash”.
 
 **When the cat appears, you’re done.** From now on, just double-click.
 
-If you can’t find “Open Anyway”, do step 2 again (the button stays for about an hour).
+If you can’t find “Open Anyway”, do step 3 again (the button stays for about an hour).
 
 > **Why this happens:** MyKiddy has not been checked by Apple (that needs a paid membership).
 > Only do this for a copy you downloaded from this page.
@@ -85,8 +89,8 @@ To remove the app, quit it and drag MyKiddy to the Trash.
 Needs macOS 15+ and Swift 6+ (Xcode or Command Line Tools). Code comments are in Japanese.
 
 ```sh
-./scripts/build-app.sh        # build build/MyKiddy.app
-./scripts/package-app.sh      # build the distributable build/MyKiddy.zip
+sh scripts/build-app.sh       # build build/MyKiddy.app
+sh scripts/package-app.sh     # build the distributable build/MyKiddy.zip
 swift run CatSim              # headless check of the cats' behaviour
 ```
 
