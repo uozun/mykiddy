@@ -1,0 +1,320 @@
+{
+  "body": "kitten",
+  "fps": 30,
+  "note": "区間は [start, start+frames]。ループする動きは start と start+frames が同じ姿勢。walk・run は1区間で stride だけ進む（骨組みの長さの単位）。paw はループせず、pawExtension 0〜1 で区間をこする。",
+  "bodyLength": 0.88,
+  "pointsPerUnit": 119.048,
+  "stride": {
+    "walk": 1.2,
+    "trot": 1.8,
+    "run": 2.55,
+    "dribble": 0.6,
+    "hop": 0.96,
+    "carry": 1.2,
+    "carryTrot": 1.8
+  },
+  "pawTip": {
+    "forward": 0.336,
+    "right": 0.091,
+    "note": "paw の最後のフレームで、右前足の指の付け根が足元の中心からどれだけ前・右にあるか（Blender で猫は -Y を向き、右は -X）"
+  },
+  "pawTipLeft": {
+    "forward": 0.336,
+    "right": -0.091,
+    "note": "pawLeft の最後のフレームの左前足（right は負＝左）"
+  },
+  "clingTip": {
+    "forward": 0.36,
+    "right": -0.0,
+    "note": "cling で、両前足の指の付け根の真ん中が足元の中心からどれだけ前・右にあるか（カーソルを挟む所）"
+  },
+  "carryTip": {
+    "forward": 0.3926,
+    "right": -0.0006,
+    "up": 0.4166,
+    "note": "carry の最初のフレームで、口先（鼻先とあご先の真ん中）が足元の中心からどれだけ前・右・上にあるか"
+  },
+  "carryPath": {
+    "points": [
+      {
+        "forward": 0.3954,
+        "right": 0.0,
+        "up": 0.4267
+      },
+      {
+        "forward": 0.3965,
+        "right": 0.0,
+        "up": 0.4102
+      },
+      {
+        "forward": 0.3978,
+        "right": 0.0,
+        "up": 0.3688
+      },
+      {
+        "forward": 0.3962,
+        "right": 0.0,
+        "up": 0.3127
+      },
+      {
+        "forward": 0.3897,
+        "right": -0.0002,
+        "up": 0.2438
+      },
+      {
+        "forward": 0.3767,
+        "right": -0.0003,
+        "up": 0.1775
+      },
+      {
+        "forward": 0.3618,
+        "right": 0.0012,
+        "up": 0.1317
+      },
+      {
+        "forward": 0.3472,
+        "right": 0.0042,
+        "up": 0.1028
+      },
+      {
+        "forward": 0.3315,
+        "right": 0.0068,
+        "up": 0.0788
+      },
+      {
+        "forward": 0.3187,
+        "right": 0.0083,
+        "up": 0.0628
+      },
+      {
+        "forward": 0.3135,
+        "right": 0.0087,
+        "up": 0.0569
+      }
+    ],
+    "note": "carryPick（拾う・置く）を u＝0〜1 で等分した所の口先（u＝0 頭を上げてくわえた形・1 頭を床へ下げた形）"
+  },
+  "dribbleTaps": {
+    "taps": [
+      {
+        "paw": "R",
+        "t": 0.0,
+        "forward": 0.3,
+        "right": 0.05
+      },
+      {
+        "paw": "L",
+        "t": 0.5,
+        "forward": 0.3,
+        "right": -0.05
+      }
+    ],
+    "note": "dribble で前足が着く（叩く）瞬間の区間の割合 t と、その指の付け根の位置（足元の中心から・right は負＝左）"
+  },
+  "clips": [
+    {
+      "name": "stand",
+      "start": 0,
+      "frames": 90,
+      "loop": true
+    },
+    {
+      "name": "walk",
+      "start": 91,
+      "frames": 90,
+      "loop": true
+    },
+    {
+      "name": "run",
+      "start": 182,
+      "frames": 54,
+      "loop": true
+    },
+    {
+      "name": "crouch",
+      "start": 237,
+      "frames": 60,
+      "loop": true
+    },
+    {
+      "name": "windUp",
+      "start": 298,
+      "frames": 20,
+      "loop": true
+    },
+    {
+      "name": "paw",
+      "start": 319,
+      "frames": 20,
+      "loop": false
+    },
+    {
+      "name": "pawLeft",
+      "start": 340,
+      "frames": 20,
+      "loop": false
+    },
+    {
+      "name": "jump",
+      "start": 361,
+      "frames": 18,
+      "loop": false
+    },
+    {
+      "name": "lookAround",
+      "start": 380,
+      "frames": 72,
+      "loop": true
+    },
+    {
+      "name": "sit",
+      "start": 453,
+      "frames": 90,
+      "loop": true
+    },
+    {
+      "name": "groom",
+      "start": 544,
+      "frames": 60,
+      "loop": true
+    },
+    {
+      "name": "yawn",
+      "start": 605,
+      "frames": 60,
+      "loop": false
+    },
+    {
+      "name": "sleep",
+      "start": 666,
+      "frames": 120,
+      "loop": true
+    },
+    {
+      "name": "dribble",
+      "start": 787,
+      "frames": 16,
+      "loop": true
+    },
+    {
+      "name": "trot",
+      "start": 804,
+      "frames": 72,
+      "loop": true
+    },
+    {
+      "name": "cling",
+      "start": 877,
+      "frames": 20,
+      "loop": true
+    },
+    {
+      "name": "pounce",
+      "start": 898,
+      "frames": 20,
+      "loop": false
+    },
+    {
+      "name": "stalk",
+      "start": 919,
+      "frames": 90,
+      "loop": true
+    },
+    {
+      "name": "knead",
+      "start": 1010,
+      "frames": 48,
+      "loop": true
+    },
+    {
+      "name": "sleepFlat",
+      "start": 1059,
+      "frames": 120,
+      "loop": true
+    },
+    {
+      "name": "hop",
+      "start": 1180,
+      "frames": 36,
+      "loop": true
+    },
+    {
+      "name": "swipe",
+      "start": 1217,
+      "frames": 20,
+      "loop": false
+    },
+    {
+      "name": "swipeLeft",
+      "start": 1238,
+      "frames": 20,
+      "loop": false
+    },
+    {
+      "name": "hiss",
+      "start": 1259,
+      "frames": 72,
+      "loop": false
+    },
+    {
+      "name": "meow",
+      "start": 1332,
+      "frames": 36,
+      "loop": false
+    },
+    {
+      "name": "stretch",
+      "start": 1369,
+      "frames": 120,
+      "loop": false
+    },
+    {
+      "name": "carry",
+      "start": 1490,
+      "frames": 90,
+      "loop": true
+    },
+    {
+      "name": "carryTrot",
+      "start": 1581,
+      "frames": 72,
+      "loop": true
+    },
+    {
+      "name": "carryPick",
+      "start": 1654,
+      "frames": 30,
+      "loop": false
+    },
+    {
+      "name": "sitDown",
+      "start": 1685,
+      "frames": 27,
+      "loop": false
+    },
+    {
+      "name": "lieDown",
+      "start": 1713,
+      "frames": 42,
+      "loop": false
+    },
+    {
+      "name": "lieFlat",
+      "start": 1756,
+      "frames": 72,
+      "loop": false
+    },
+    {
+      "name": "sleepProne",
+      "start": 1829,
+      "frames": 120,
+      "loop": true
+    },
+    {
+      "name": "lieProne",
+      "start": 1950,
+      "frames": 78,
+      "loop": false
+    }
+  ]
+}

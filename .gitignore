@@ -1,0 +1,9 @@
+.build/
+build/
+.DS_Store
+.env
+.env.*
+__pycache__/
+
+# Meshy の元の GLB（骨入れも含む）は git に入れない＝規約で手元に残す物・大きい・アプリは usdz を読む
+assets/models/*.glb

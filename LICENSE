@@ -1,0 +1,36 @@
+MyKiddy is licensed in two parts.
+
+1. Source code and everything else in this repository, except the files listed
+   in part 2, is licensed under the MIT License below.
+
+2. The 3D cat models and their images in assets/models/
+   (*.usdz and *-eyes-*.png) are NOT covered by the MIT License.
+   They were generated with Meshy AI (https://www.meshy.ai) and then rigged and
+   animated in Blender. All rights reserved, except that you may use and
+   redistribute them unmodified, only as part of MyKiddy (this repository or a
+   fork of it). You may not use them separately from MyKiddy, and you may not
+   use them to train, develop, or improve AI models.
+
+--------------------------------------------------------------------------------
+
+MIT License
+
+Copyright (c) 2026 uozun
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
