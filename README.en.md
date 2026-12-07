@@ -100,7 +100,7 @@ swift run CatSim              # headless check of the cats' behaviour
 
 ## 3D models and license
 
-- The 3D cat models were generated with **[Meshy](https://www.meshy.ai)** (AI), then rigged and animated in Blender.
+- The 3D cat models were generated with **[Meshy](https://www.meshy.ai)** (AI), including the initial rig; the rig was then reworked and the cats were animated in Blender.
 - **The code is MIT licensed.**
 - **The 3D models and their images (`assets/models/*.usdz`, `*-eyes-*.png`) are not covered by MIT.**
   You may use and redistribute them unmodified, only as part of MyKiddy. See [`LICENSE`](LICENSE).
