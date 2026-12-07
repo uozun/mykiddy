@@ -2,6 +2,8 @@
 
 **[English](README.en.md)**
 
+<img src="guide/hero.png" width="720" alt="使い方。ウィンドウに乗った2匹の子猫が見下ろしている">
+
 画面の上で子猫が歩き回り、マウスカーソルを追いかけて、前足でチョンチョンする Mac のアプリです。無料です。
 
 遊び方は2つ。子猫1匹の **kiddy** と、子猫とマンチカンの2匹が出る **friends** です。
@@ -164,7 +166,7 @@ swift run --scratch-path /private/tmp/mykiddy-build CatSim   # 猫の動きの�
 - 猫の 3D モデルは **Meshy（AI で 3D モデルを作るサービス・https://www.meshy.ai）で形と骨を作り**、Blender で骨を直して動きを付けました。
   モデルのファイル（`assets/models/*.usdz`）の中にも「Meshy の AI で作った」ことを書き込んであります。
 - **コードは MIT ライセンス**です（自由に使えます）。
-- **3D モデルとその画像（`assets/models/*.usdz`・`*-eyes-*.png`）は MIT の対象外**です。
+- **3D モデルとその画像（`assets/models/*.usdz`・`*-eyes-*.png`・説明書の最初の絵）は MIT の対象外**です。
   MyKiddy の一部として、手を加えずに使う・配ることだけができます（MyKiddy から取り出して別に使う・AI の学習に使うことはできません）。
 - くわしくは [`LICENSE`](LICENSE) を見てください。
 

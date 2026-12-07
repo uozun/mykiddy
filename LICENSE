@@ -4,7 +4,8 @@ MyKiddy is licensed in two parts.
    in part 2, is licensed under the MIT License below.
 
 2. The 3D cat models and their images in assets/models/
-   (*.usdz and *-eyes-*.png) are NOT covered by the MIT License.
+   (*.usdz and *-eyes-*.png), and the picture rendered from them
+   (guide/hero.png), are NOT covered by the MIT License.
    They were generated and initially rigged with Meshy AI (https://www.meshy.ai),
    then re-rigged and animated in Blender. All rights reserved, except that you may use and
    redistribute them unmodified, only as part of MyKiddy (this repository or a

@@ -13,6 +13,7 @@ cp "$BIN_PATH" "$APP_PATH/Contents/MacOS/MyKiddy"
 cp "$ROOT/macOS/Info.plist" "$APP_PATH/Contents/Info.plist"
 # 猫の 3D モデル（作り直し＝scripts/cat/build.py）
 mkdir -p "$APP_PATH/Contents/Resources"
+cp "$ROOT/macOS/AppIcon.icns" "$APP_PATH/Contents/Resources/"
 cp "$ROOT/assets/models/cat.usdz" "$ROOT/assets/models/cat-clips.json" \
    "$ROOT/assets/models/munchkin.usdz" "$ROOT/assets/models/munchkin-clips.json" \
    "$APP_PATH/Contents/Resources/"

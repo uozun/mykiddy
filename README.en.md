@@ -2,6 +2,8 @@
 
 **[日本語](README.md)**
 
+<img src="guide/hero.png" width="720" alt="User guide. Two kittens on a window looking down at it">
+
 A free Mac app: a kitten walks around on your screen, chases your mouse cursor, and taps it with its paw.
 
 Two ways to play: **kiddy** (one striped kitten) and **friends** (the kitten and a Munchkin together).
@@ -103,7 +105,7 @@ swift run CatSim              # headless check of the cats' behaviour
 
 - The 3D cat models were generated with **[Meshy](https://www.meshy.ai)** (AI), including the initial rig; the rig was then reworked and the cats were animated in Blender.
 - **The code is MIT licensed.**
-- **The 3D models and their images (`assets/models/*.usdz`, `*-eyes-*.png`) are not covered by MIT.**
+- **The 3D models and their images (`assets/models/*.usdz`, `*-eyes-*.png` and the top picture) are not covered by MIT.**
   You may use and redistribute them unmodified, only as part of MyKiddy. See [`LICENSE`](LICENSE).
 
 ## Trademarks

@@ -17,7 +17,7 @@ lipo -create "$WORK/MyKiddy-arm64" "$WORK/MyKiddy-x86_64" -output "$APP/Contents
 strip -S -x "$APP/Contents/MacOS/MyKiddy"
 cp macOS/Info.plist "$APP/Contents/Info.plist"
 cp assets/models/cat.usdz assets/models/cat-clips.json assets/models/munchkin.usdz assets/models/munchkin-clips.json \
-   assets/models/*-eyes-*.png LICENSE "$APP/Contents/Resources/"
+   assets/models/*-eyes-*.png macOS/AppIcon.icns LICENSE "$APP/Contents/Resources/"
 codesign --force --sign - --identifier app.mykiddy "$APP"
 codesign --verify --strict "$APP"
 rm -f "$ROOT/build/MyKiddy.zip"
