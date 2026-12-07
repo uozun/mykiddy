@@ -85,6 +85,7 @@ To remove the app, quit it and drag MyKiddy to the Trash.
 - With two cats, they play tag, share the cursor, and sleep next to each other.
 - With two cats, lead them into a small window from above and they hang on its top edge and watch.
 - With two cats, play a song in Apple’s Music app (in front) and they sit in its window and nod along.
+- With two monitors, the cats walk across both (three or more have not been tested).
 
 ## For developers
 
