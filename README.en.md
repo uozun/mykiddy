@@ -4,7 +4,7 @@
 
 <img src="guide/hero.png" width="720" alt="User guide. Two kittens on a window looking down at it">
 
-A free Mac app: a kitten walks around on your screen, chases your mouse cursor, and taps it with its paw.
+A Mac app: a kitten walks around on your screen, chases your mouse cursor, and taps it with its paw.
 
 Two ways to play: **kiddy** (one striped kitten) and **friends** (the kitten and a Munchkin together).
 
