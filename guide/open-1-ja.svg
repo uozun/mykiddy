@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="300" viewBox="0 0 480 300" role="img" aria-label="「開いていません」の画面。下の「完了」を押す" font-family="-apple-system, BlinkMacSystemFont, 'Hiragino Sans', 'Noto Sans JP', sans-serif">
+<rect x="1" y="1" width="478" height="298" rx="16" fill="#ffffff" stroke="#c7c7cc" stroke-width="2"/>
+<text x="160" y="48" font-size="19" font-weight="700" fill="#1d1d1f" text-anchor="middle">“MyKiddy”は開いていません</text>
+<rect x="40" y="70" width="240" height="10" rx="5" fill="#d2d2d7" stroke="none" stroke-width="0"/>
+<rect x="40" y="90" width="240" height="10" rx="5" fill="#d2d2d7" stroke="none" stroke-width="0"/>
+<rect x="40" y="110" width="170" height="10" rx="5" fill="#d2d2d7" stroke="none" stroke-width="0"/>
+<rect x="40" y="150" width="240" height="40" rx="20" fill="#0a84ff" stroke="none" stroke-width="0"/>
+<text x="160" y="176" font-size="16" font-weight="600" fill="#ffffff" text-anchor="middle">ゴミ箱に入れる</text>
+<rect x="40" y="206" width="240" height="40" rx="20" fill="#e5e5ea" stroke="none" stroke-width="0"/>
+<text x="160" y="232" font-size="16" font-weight="700" fill="#1d1d1f" text-anchor="middle">完了</text>
+<rect x="30" y="198" width="260" height="56" rx="28" fill="none" stroke="#e5231b" stroke-width="5"/>
+<text x="300" y="232" font-size="18" font-weight="700" fill="#e5231b" text-anchor="start">◀ ここを押す</text>
+<text x="300" y="176" font-size="18" font-weight="700" fill="#6e6e73" text-anchor="start">✕ 押さない</text>
+</svg>

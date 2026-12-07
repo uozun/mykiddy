@@ -292,16 +292,10 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private var musicEdge: MusicEdge?
     private var musicWhy = ""
 
-    /// 何匹で遊ぶか（メニューで選ぶ・次の起動でも覚えておく）。kiddy＝1匹（モデルの名前＝cat（子猫）・munchkin（マンチカン））・friend＝2匹。
-    /// UserDefaults：mode＝kiddy／friend・cat＝kiddy の猫。
-    private static let kiddy = [(tr("子猫", "Kitten"), "cat"), (tr("マンチカン", "Munchkin"), "munchkin")]
+    /// 何匹で遊ぶか（メニューで選ぶ・次の起動でも覚えておく）。kiddy＝子猫1匹・friend＝子猫とマンチカンの2匹。UserDefaults の mode。
+    private static let kiddyCats = ["cat"]
     private static let friendCats = ["cat", "munchkin"]
-    private var choice: String = {
-        let d = UserDefaults.standard
-        if d.string(forKey: "mode") == "friend" { return "friend" }
-        let cat = d.string(forKey: "cat") ?? "cat"
-        return AppDelegate.kiddy.contains { $0.1 == cat } ? cat : "cat"
-    }()
+    private var choice: String = UserDefaults.standard.string(forKey: "mode") == "friend" ? "friend" : "kiddy"
     private var choiceItems: [NSMenuItem] = []
     // カーソル移動が黙って効いていない（権限が無い等）のを見つけるため。
     private var lastWarp: (from: CGPoint, to: CGPoint)?
@@ -329,7 +323,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     /// spots＝前にいた所（同じ猫はそこから・増えた猫は1匹目の横から）。切り替えで読めないモデルがあれば作り直さない（false）。
     @discardableResult
     private func makeCats(_ choice: String, at spots: [CGPoint], keep previous: [String: CGPoint] = [:], push: Bool) -> Bool {
-        let list = choice == "friend" ? Self.friendCats : [choice]
+        let list = choice == "friend" ? Self.friendCats : Self.kiddyCats
         // DESKTOPCAT_MODEL（別の usdz を試す）は1匹の時だけ。
         let loaded = force2D ? list.map { _ in nil } : list.map { loadCat(tuning: CatTuning(), name: $0, override: list.count == 1) }
         if !force2D, loaded.contains(where: { $0 == nil }), !renderers.isEmpty { return false }
@@ -381,10 +375,8 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             menu.addItem(item)
             choiceItems.append(item)
         }
-        menu.addItem(.sectionHeader(title: tr("1匹（kiddy）", "One cat (kiddy)")))
-        for (title, name) in Self.kiddy { add(title, name) }
-        menu.addItem(.sectionHeader(title: tr("2匹（friend）", "Two cats (friend)")))
-        add(tr("子猫とマンチカン", "Kitten & Munchkin"), "friend")
+        add(tr("kiddy（子猫1匹）", "kiddy (one kitten)"), "kiddy")
+        add(tr("friend（2匹）", "friend (two cats)"), "friend")
         menu.addItem(.separator())
         let quit = NSMenuItem(title: tr("終了", "Quit"),action: #selector(quit), keyEquivalent: "q")
         quit.target = self
@@ -398,7 +390,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         warpMisses = 0
     }
 
-    /// 1匹（子猫・マンチカン）／2匹（friend）を選ぶ＝猫たちを作り直す（今いる所から始め直す）。
+    /// kiddy（1匹）／friend（2匹）を選ぶ＝猫たちを作り直す（今いる所から始め直す）。
     @objc private func choose(_ sender: NSMenuItem) {
         guard let name = sender.representedObject as? String, name != choice else { return }
         var previous: [String: CGPoint] = [:]
@@ -406,10 +398,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         let spots = friends.cats.map(\.pose.position)
         guard makeCats(name, at: spots, keep: previous, push: friends.pushEnabled) else { return }
         choice = name
-        let d = UserDefaults.standard
-        let together = name == "friend"
-        d.set(together ? name : "kiddy", forKey: "mode")
-        if !together { d.set(name, forKey: "cat") }
+        UserDefaults.standard.set(name, forKey: "mode")
         choiceItems.forEach { $0.state = ($0.representedObject as? String) == name ? .on : .off }
         lastWarp = nil
     }

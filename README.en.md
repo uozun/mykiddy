@@ -4,7 +4,7 @@
 
 A free Mac app: a kitten walks around on your screen, chases your mouse cursor, and taps it with its paw.
 
-There are two cats (an American Shorthair kitten and a Munchkin). Play with one, or with both together.
+Two ways to play: **kiddy** (one striped kitten) and **friend** (the kitten and a Munchkin together).
 
 ---
 
@@ -19,20 +19,26 @@ There are two cats (an American Shorthair kitten and a Munchkin). Play with one,
 
 ### 2. Double-click MyKiddy
 
-**The first time, your Mac will say it can’t open the app. Nothing is broken.**
-Click **Done** (do not click “Move to Trash”).
+**The first time, you’ll see a message like this. Nothing is broken.**
+
+<img src="guide/open-1-en.svg" width="420" alt="The “Not Opened” dialog. Click “Done”">
+
+Click **Done**. Do **not** click the blue “Move to Trash”.
 
 ### 3. Tell your Mac it’s OK
 
 1. **Apple menu** (top left) → **System Settings**
 2. **Privacy & Security** in the sidebar
-3. Scroll down to **Security** and click **Open Anyway**
-4. Click **Open Anyway** (or **Open**) again, and enter your Mac password
+3. Scroll down to the **Security** heading (not the very bottom, a little above it)
+4. Next to “MyKiddy was blocked”, click **Open Anyway**
+
+<img src="guide/open-2-en.svg" width="560" alt="Click “Open Anyway” in the Security section">
+
+5. Click **Open Anyway** again, and enter your Mac password
 
 **When the cat appears, you’re done.** From now on, just double-click.
 
-- If you can’t find “Open Anyway”, do step 2 again (the button stays for about an hour).
-- On some macOS versions you click “Open” before “Open Anyway”.
+If you can’t find “Open Anyway”, do step 2 again (the button stays for about an hour).
 
 > **Why this happens:** MyKiddy has not been checked by Apple (that needs a paid membership).
 > Only do this for a copy you downloaded from this page.
@@ -50,8 +56,8 @@ To remove the app, quit it and drag MyKiddy to the Trash.
 | Item | What it does |
 |---|---|
 | Let cats touch the cursor | When checked, the cats push a resting cursor. Uncheck it and they never touch it. |
-| One cat (kiddy): Kitten / Munchkin | One cat. |
-| Two cats (friend): Kitten & Munchkin | The kitten (big brother) and the Munchkin (little brother). |
+| kiddy (one kitten) | The striped kitten. |
+| friend (two cats) | The kitten (big brother) and the Munchkin (little brother). |
 | Quit | The cats go home. |
 
 ## Safety
@@ -93,6 +99,10 @@ swift run CatSim              # headless check of the cats' behaviour
 - **The code is MIT licensed.**
 - **The 3D models and their images (`assets/models/*.usdz`, `*-eyes-*.png`) are not covered by MIT.**
   You may use and redistribute them unmodified, only as part of MyKiddy. See [`LICENSE`](LICENSE).
+
+## Trademarks
+
+Apple, Mac and macOS are trademarks of Apple Inc. MyKiddy is not affiliated with Apple. The pictures are our own drawings and look different from the real screens.
 
 ## Disclaimer
 
