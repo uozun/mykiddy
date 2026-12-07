@@ -10,6 +10,12 @@ Two ways to play: **kiddy** (one striped kitten) and **friends** (the kitten and
 
 ## Getting started
 
+**Read this first**
+
+- **Requires** macOS 15 or later (Apple menu → About This Mac).
+- **You’ll see one warning from your Mac along the way.** MyKiddy has not been checked by Apple (that needs a paid membership). See [Apple’s explanation](https://support.apple.com/en-us/102445).
+- Only follow these steps for a copy you downloaded from this page.
+
 ### 1. Download
 
 **[Click here to download (MyKiddy.zip)](../../releases/latest/download/MyKiddy.zip)**
@@ -27,28 +33,24 @@ Open **Finder** → **Downloads**, then drag **MyKiddy** onto **Applications** i
 
 <img src="guide/open-1-en.svg" width="420" alt="The “Not Opened” dialog. Click “Done”">
 
-Click **Done**. Do **not** click the blue “Move to Trash”.
+Click <kbd>Done</kbd>. Do **not** click the blue <kbd>Move to Trash</kbd>.
+
+The message just closes and **no cat appears yet. That’s expected.** Go on to step 4.
 
 ### 4. Tell your Mac it’s OK
 
 1. **Apple menu** (top left) → **System Settings**
 2. **Privacy & Security** in the sidebar
 3. Scroll down to the **Security** heading (not the very bottom, a little above it)
-4. Next to “MyKiddy was blocked”, click **Open Anyway**
+4. Next to “MyKiddy was blocked”, click <kbd>Open Anyway</kbd>
 
 <img src="guide/open-2-en.svg" width="560" alt="Click “Open Anyway” in the Security section">
 
-5. Click **Open Anyway** again, and enter your Mac password
+5. Click <kbd>Open Anyway</kbd> again, and enter your Mac password
 
 **When the cat appears, you’re done.** From now on, just double-click.
 
-If you can’t find “Open Anyway”, do step 3 again (the button stays for about an hour).
-
-> **Why this happens:** MyKiddy has not been checked by Apple (that needs a paid membership).
-> Only do this for a copy you downloaded from this page.
-> See [Apple’s explanation](https://support.apple.com/en-us/102445).
-
-**Requires** macOS 15 or later (Apple menu → About This Mac).
+If you can’t find <kbd>Open Anyway</kbd>, do step 3 again (the button stays for about an hour).
 
 ## Quitting
 
@@ -72,8 +74,8 @@ To remove the app, quit it and drag MyKiddy to the Trash.
 
 ## If you see “The cat couldn’t move the cursor”
 
-1. Click **Open Settings**.
-2. Turn on **MyKiddy** (if it isn’t listed, add it with “+”).
+1. Click <kbd>Open Settings</kbd>.
+2. Turn on **MyKiddy** (if it isn’t listed, add it with <kbd>+</kbd>).
 3. Choose 🐈‍⬛ → **Quit**, then open MyKiddy again.
 
 ## Things to watch for
