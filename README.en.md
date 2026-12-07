@@ -55,9 +55,8 @@ To remove the app, quit it and drag MyKiddy to the Trash.
 
 | Item | What it does |
 |---|---|
-| Let cats touch the cursor | When checked, the cats push a resting cursor. Uncheck it and they never touch it. |
-| kiddy (one kitten) | The striped kitten. |
-| friend (two cats) | The kitten (big brother) and the Munchkin (little brother). |
+| kiddy | One striped kitten. |
+| friend | The kitten (big brother) and the Munchkin (little brother). |
 | Quit | The cats go home. |
 
 ## Safety
@@ -71,7 +70,7 @@ To remove the app, quit it and drag MyKiddy to the Trash.
 
 1. Click **Open Settings**.
 2. Turn on **MyKiddy** (if it isn’t listed, add it with “+”).
-3. Click 🐈‍⬛ and turn on “Let cats touch the cursor” again.
+3. Choose 🐈‍⬛ → **Quit**, then open MyKiddy again.
 
 ## Things to watch for
 

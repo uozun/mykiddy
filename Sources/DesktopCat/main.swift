@@ -281,7 +281,6 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
     private var timer: Timer?
     private var rate: Double = 0
     private var statusItem: NSStatusItem!
-    private var pushItem: NSMenuItem!
     private var lastModes: [CatMode?] = []
     /// 覗けるかもしれないウィンドウ（2匹の時だけ・`windowEvery` 秒ごとに読む）。
     private var windows: [PeekWindow] = []
@@ -361,11 +360,6 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         statusItem = NSStatusBar.system.statusItem(withLength: NSStatusItem.squareLength)
         statusItem.button?.title = "🐈‍⬛"
         let menu = NSMenu()
-        pushItem = NSMenuItem(title: tr("カーソルにちょっかいを出す", "Let cats touch the cursor"),action: #selector(togglePush), keyEquivalent: "")
-        pushItem.target = self
-        pushItem.state = .on
-        menu.addItem(pushItem)
-        menu.addItem(.separator())
         func add(_ title: String, _ name: String) {
             let item = NSMenuItem(title: title, action: #selector(choose(_:)), keyEquivalent: "")
             item.target = self
@@ -375,19 +369,13 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
             menu.addItem(item)
             choiceItems.append(item)
         }
-        add(tr("kiddy（子猫1匹）", "kiddy (one kitten)"), "kiddy")
-        add(tr("friend（2匹）", "friend (two cats)"), "friend")
+        add("kiddy", "kiddy")
+        add("friend", "friend")
         menu.addItem(.separator())
-        let quit = NSMenuItem(title: tr("終了", "Quit"),action: #selector(quit), keyEquivalent: "q")
+        let quit = NSMenuItem(title: "Quit",action: #selector(quit), keyEquivalent: "q")
         quit.target = self
         menu.addItem(quit)
         statusItem.menu = menu
-    }
-
-    @objc private func togglePush() {
-        friends.pushEnabled.toggle()
-        pushItem.state = friends.pushEnabled ? .on : .off
-        warpMisses = 0
     }
 
     /// kiddy（1匹）／friend（2匹）を選ぶ＝猫たちを作り直す（今いる所から始め直す）。
@@ -464,7 +452,6 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         }
         if warpMisses >= 3 && friends.pushEnabled {
             friends.pushEnabled = false
-            pushItem.state = .off
             showPermissionGuide()
         }
 
@@ -496,13 +483,13 @@ final class AppDelegate: NSObject, NSApplicationDelegate {
         alert.informativeText = tr("""
         macOS の許可が必要かもしれません。
         「システム設定」→「プライバシーとセキュリティ」→「アクセシビリティ」で MyKiddy をオンにしてから、\
-        メニューバーの 🐈‍⬛ で「カーソルにちょっかいを出す」をもう一度オンにしてください。
+        メニューバーの 🐈‍⬛ →「Quit」で終わって、MyKiddy をもう一度開いてください。
 
         （このアプリはカーソルを少し動かすだけで、クリックやキー入力は一切しません）
         """, """
         macOS may need your permission.
-        Turn on MyKiddy in System Settings → Privacy & Security → Accessibility, then click 🐈‍⬛ in the menu bar \
-        and turn on “Let cats touch the cursor” again.
+        Turn on MyKiddy in System Settings → Privacy & Security → Accessibility, then quit with 🐈‍⬛ → Quit \
+        and open MyKiddy again.
 
         (This app only moves the cursor a little. It never clicks or types.)
         """)
